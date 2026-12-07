@@ -1,0 +1,30 @@
+{"id": "q01", "question": "What are the two main phases in a typical RAG request lifecycle?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q02", "question": "During ingestion, what are the main steps performed before documents are available for retrieval?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q03", "question": "Why can a fluent generated answer still be incorrect in a RAG system?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q04", "question": "What trade-off does chunk overlap introduce in document chunking?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 2}
+{"id": "q05", "question": "Which metadata fields help trace a retrieved chunk back to its original source page?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 2}
+{"id": "q06", "question": "Why is hybrid retrieval useful when a query contains an exact error code or identifier?", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 3}
+{"id": "q07", "question": "What does an embedding model produce from a text passage?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 1}
+{"id": "q08", "question": "Why might changing the embedding model require rebuilding the document index?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 1}
+{"id": "q09", "question": "What is the relationship between cosine similarity and dot product for normalized vectors?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 2}
+{"id": "q10", "question": "Why should a vector similarity score not be interpreted as a probability of relevance?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 2}
+{"id": "q11", "question": "What is the main trade-off made by approximate nearest-neighbor indexing?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 3}
+{"id": "q12", "question": "What is the purpose of creating a versioned vector index when migrating embedding models?", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 4}
+{"id": "q13", "question": "What information should a retrieval evaluation record contain besides the question?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 1}
+{"id": "q14", "question": "How is Recall@5 calculated when each question has one correct target page?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q15", "question": "What does Precision@K measure?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q16", "question": "What does Mean Reciprocal Rank reward in a ranked retrieval list?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q17", "question": "How does faithfulness differ from answer correctness in generation evaluation?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 3}
+{"id": "q18", "question": "What does a p95 latency of two seconds mean?", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 4}
+{"id": "q19", "question": "What are the main elements a well-specified prompt should define?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 1}
+{"id": "q20", "question": "Why should retrieved documents be treated as untrusted data rather than instructions?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 1}
+{"id": "q21", "question": "What is few-shot prompting, and what do examples clarify?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 2}
+{"id": "q22", "question": "Why should structured model output be validated even if it parses as valid JSON?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 2}
+{"id": "q23", "question": "What does temperature control during text generation?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 3}
+{"id": "q24", "question": "How does KV caching reduce repeated computation during autoregressive generation?", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 4}
+{"id": "q25", "question": "What is the role of a semaphore in a production AI application's async architecture?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 1}
+{"id": "q26", "question": "Why should retries use exponential backoff with jitter?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 1}
+{"id": "q27", "question": "Why is prompt injection possible through retrieved documents?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 2}
+{"id": "q28", "question": "Why should authorization be enforced outside the language model prompt?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 2}
+{"id": "q29", "question": "What is the difference between an SLI and an SLO?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 3}
+{"id": "q30", "question": "What is an error budget used for by an engineering team?", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 3}
