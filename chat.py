@@ -15,7 +15,7 @@ CLIENT=genai.Client(api_key=API)
 MODEL = "gemini-3.5-flash-lite"
 
 SYSTEM_PROMPT = """
-Act as a Professional Assistant and answer the user Question from the received context in short max 3 lines form with easy and simple language if question not related to the context then say i don't know.
+Act as a Professional Assistant and answer the user Question from the received context in short lines form with easy and simple language if question not related to the context then say i don't know.
 """
 
 CONVERSATION_HISTORY = [

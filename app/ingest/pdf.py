@@ -108,38 +108,38 @@ def main():
         file_name = pdf_path.name
         with pymupdf.open(pdf_path) as doc:
             pages = pdf_loader(doc, file_name)
-    all_chunks = []
-    for page in pages:
-        for chunk_text in chunking(page["text"]):
-            all_chunks.append({
-                "file_name":file_name,
-                "page_number": page["page_number"],
-                "chunks": chunk_text
-            })
-    print("Total extracted chunks:", len(all_chunks))
-    embeds = embedding(all_chunks)
-   
-
-    cur.execute("DELETE FROM chunks WHERE file_name = %s", (file_name,))
-
-    rows = []
-    for i, chunks in enumerate(all_chunks):
-            rows.append(
-                (chunks["file_name"],
-                chunks["page_number"],
-                chunks["chunks"],
-                embeds[i].tolist()
-            ))
-
+        all_chunks = []
+        for page in pages:
+            for chunk_text in chunking(page["text"]):
+                all_chunks.append({
+                    "file_name":file_name,
+                    "page_number": page["page_number"],
+                    "chunks": chunk_text
+                })
+        print("Total extracted chunks:", len(all_chunks))
+        embeds = embedding(all_chunks)
     
-    cur.executemany(
-        """
-        INSERT INTO chunks (file_name,page , content , embedding) VALUES(%s, %s , %s ,%s);
-        """,
-        rows
-   
-        )
-    con.commit()
+
+        cur.execute("DELETE FROM chunks WHERE file_name = %s", (file_name,))
+
+        rows = []
+        for i, chunks in enumerate(all_chunks):
+                rows.append(
+                    (chunks["file_name"],
+                    chunks["page_number"],
+                    chunks["chunks"],
+                    embeds[i].tolist()
+                ))
+
+        
+        cur.executemany(
+            """
+            INSERT INTO chunks (file_name,page , content , embedding) VALUES(%s, %s , %s ,%s);
+            """,
+            rows
+    
+            )
+        con.commit()
     print("Embeddings shape:", embeds.shape)  
 
 
