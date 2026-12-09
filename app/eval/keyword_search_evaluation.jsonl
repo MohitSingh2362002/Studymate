@@ -1,0 +1,30 @@
+{"id": "q01", "question": "RAG request lifecycle phases", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q02", "question": "document ingestion steps", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q03", "question": "RAG fluent incorrect answers", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 1}
+{"id": "q04", "question": "chunk overlap trade-off", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 2}
+{"id": "q05", "question": "chunk metadata source page", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 2}
+{"id": "q06", "question": "hybrid retrieval exact error code identifier", "relevant_file": "01_rag_and_retrieval.pdf", "relevant_page": 3}
+{"id": "q07", "question": "text embedding model output", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 1}
+{"id": "q08", "question": "embedding model change index rebuild", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 1}
+{"id": "q09", "question": "cosine similarity dot product normalized vectors", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 2}
+{"id": "q10", "question": "vector similarity score relevance probability", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 2}
+{"id": "q11", "question": "approximate nearest-neighbor indexing trade-off", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 3}
+{"id": "q12", "question": "versioned vector index embedding model migration", "relevant_file": "02_embeddings_and_vector_databases.pdf", "relevant_page": 4}
+{"id": "q13", "question": "retrieval evaluation record fields", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 1}
+{"id": "q14", "question": "Recall@5 single target page", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q15", "question": "Precision@K", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q16", "question": "Mean Reciprocal Rank", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 2}
+{"id": "q17", "question": "faithfulness answer correctness", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 3}
+{"id": "q18", "question": "p95 latency", "relevant_file": "03_llm_evaluation_and_observability.pdf", "relevant_page": 4}
+{"id": "q19", "question": "prompt specification elements", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 1}
+{"id": "q20", "question": "retrieved documents untrusted data", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 1}
+{"id": "q21", "question": "few-shot prompting examples", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 2}
+{"id": "q22", "question": "structured output JSON validation", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 2}
+{"id": "q23", "question": "temperature", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 3}
+{"id": "q24", "question": "KV caching autoregressive generation", "relevant_file": "04_prompt_engineering_and_llm_serving.pdf", "relevant_page": 4}
+{"id": "q25", "question": "semaphore async architecture", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 1}
+{"id": "q26", "question": "exponential backoff jitter", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 1}
+{"id": "q27", "question": "prompt injection retrieved documents", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 2}
+{"id": "q28", "question": "authorization outside language model prompt", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 2}
+{"id": "q29", "question": "SLI SLO", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 3}
+{"id": "q30", "question": "error budget", "relevant_file": "05_ai_application_production_and_safety.pdf", "relevant_page": 3}

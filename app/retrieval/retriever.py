@@ -33,8 +33,5 @@ def Retrieval():
            print(ans[0])
   
 
-    
-
-
 if __name__ == "__main__":
     Retrieval()

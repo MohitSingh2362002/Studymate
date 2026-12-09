@@ -1,0 +1,11 @@
+
+{"id":1,"history":[{"role":"user","content":"What is tokenization in LLMs?"}],"follow_up":"Why does it matter?","expected_rewritten_query":"Why does tokenization matter in LLMs?"}
+{"id":2,"history":[{"role":"user","content":"What are embeddings in RAG?"}],"follow_up":"How are they generated?","expected_rewritten_query":"How are embeddings generated in RAG systems?"}
+{"id":3,"history":[{"role":"user","content":"What is a vector database?"}],"follow_up":"Why do we need it?","expected_rewritten_query":"Why do we need a vector database in RAG systems?"}
+{"id":4,"history":[{"role":"user","content":"What is chunking in document processing?"}],"follow_up":"What is the ideal chunk size?","expected_rewritten_query":"What is the ideal chunk size for document processing in RAG?"}
+{"id":5,"history":[{"role":"user","content":"What is cosine similarity?"}],"follow_up":"What does a higher score indicate?","expected_rewritten_query":"What does a higher cosine similarity score indicate?"}
+{"id":6,"history":[{"role":"user","content":"What is semantic search?"}],"follow_up":"How is it different from keyword search?","expected_rewritten_query":"How is semantic search different from keyword search?"}
+{"id":7,"history":[{"role":"user","content":"What is prompt caching?"}],"follow_up":"How does it reduce API costs?","expected_rewritten_query":"How does prompt caching reduce LLM API costs?"}
+{"id":8,"history":[{"role":"user","content":"What is KV caching in LLMs?"}],"follow_up":"How does it improve inference speed?","expected_rewritten_query":"How does KV caching improve LLM inference speed?"}
+{"id":9,"history":[{"role":"user","content":"What is RAG evaluation?"}],"follow_up":"Which metrics should I use?","expected_rewritten_query":"Which metrics should I use to evaluate a RAG system?"}
+{"id":10,"history":[{"role":"user","content":"What is reranking in RAG?"}],"follow_up":"When should I use it?","expected_rewritten_query":"When should I use reranking in a RAG system?"}

@@ -1,10 +1,13 @@
+from app.retrieval.combineSearch import combine_search_results
 from app.retrieval.search import search_query
+from app.retrieval.keyword_search import keyword_search
+
 import json
 from pathlib import Path
 import time
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
-EVAL_PATH = BASE_DIR / "app/eval/questions.jsonl"
+EVAL_PATH = BASE_DIR / "app/eval/keyword_search_evaluation.jsonl"
 
 
 def load_question():
@@ -33,7 +36,9 @@ def evaluate():
         expected_page = int(items["relevant_page"])
 
         t0 = time.perf_counter()
-        rows = search_query(question, k=5)
+        rows = combine_search_results(question, k=20)
+
+
 
         times.append(time.perf_counter()-t0)
         
@@ -55,7 +60,7 @@ def evaluate():
 
         if not found:
             print(f"MISS {question_id}: expected {expected_file} p{expected_page}, "
-                  f"got {[(r[1], r[2]) for r in rows]}")
+                  f"got {[(r["file_name"], r["page"]) for r in rows]}")
         
     recall_at_5 = hit / total if total else 0
     score = score/total
