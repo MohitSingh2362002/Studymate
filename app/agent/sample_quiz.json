@@ -1,0 +1,85 @@
+{
+  "valid_quiz": {
+    "questions": [
+      {
+        "question": "What are the two main phases of a typical RAG request?",
+        "options": [
+          "Training and fine-tuning",
+          "Retrieval and generation",
+          "Tokenization and stemming",
+          "Compilation and linking"
+        ],
+        "answer_index": 1,
+        "explanation": "A RAG pipeline first retrieves relevant chunks from a knowledge base and then generates an answer grounded in those chunks.",
+        "file": "01_rag_and_retrieval.pdf",
+        "page": 1,
+        "topic": "RAG"
+      }
+    ]
+  },
+  "bad_cases": [
+    {
+      "name": "only_3_options",
+      "data": {
+        "question": "What does RAG stand for?",
+        "options": [
+          "Retrieval-Augmented Generation",
+          "Random Access Graph",
+          "Recursive Agent Graph"
+        ],
+        "answer_index": 0,
+        "explanation": "RAG stands for Retrieval-Augmented Generation.",
+        "file": "01_rag_and_retrieval.pdf",
+        "page": 1,
+        "topic": "RAG"
+      }
+    },
+    {
+      "name": "answer_index_out_of_range",
+      "data": {
+        "question": "What does RAG stand for?",
+        "options": [
+          "Retrieval-Augmented Generation",
+          "Random Access Graph",
+          "Recursive Agent Graph",
+          "Rapid Answer Generator"
+        ],
+        "answer_index": 4,
+        "explanation": "Index must be between 0 and 3.",
+        "file": "01_rag_and_retrieval.pdf",
+        "page": 1,
+        "topic": "RAG"
+      }
+    },
+    {
+      "name": "missing_topic",
+      "data": {
+        "question": "What does RAG stand for?",
+        "options": ["A", "B", "C", "D"],
+        "answer_index": 0,
+        "explanation": "Missing topic field.",
+        "file": "01_rag_and_retrieval.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "invalid_page_zero",
+      "data": {
+        "question": "What does RAG stand for?",
+        "options": ["A", "B", "C", "D"],
+        "answer_index": 0,
+        "explanation": "Page must be >= 1.",
+        "file": "01_rag_and_retrieval.pdf",
+        "page": 0,
+        "topic": "RAG"
+      }
+    },
+    {
+      "name": "empty_quiz_questions",
+      "is_quiz": true,
+      "data": {
+        "questions": []
+      }
+    }
+  ]
+}
