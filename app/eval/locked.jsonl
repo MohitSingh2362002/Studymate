@@ -1,0 +1,10 @@
+{"id": "a03", "question": "Why can a fluent generated answer still be incorrect in a RAG system?", "type": "answerable", "expected_file": "01_rag_and_retrieval.pdf", "expected_page": 1, "expected_tool": "search_notes"}
+{"id": "a09", "question": "What is the relationship between cosine similarity and dot product for normalized vectors?", "type": "answerable", "expected_file": "02_embeddings_and_vector_databases.pdf", "expected_page": 2, "expected_tool": "search_notes"}
+{"id": "a14", "question": "How is Recall@5 calculated when each question has one correct target page?", "type": "answerable", "expected_file": "03_llm_evaluation_and_observability.pdf", "expected_page": 2, "expected_tool": "search_notes"}
+{"id": "a18", "question": "What does a p95 latency of two seconds mean?", "type": "answerable", "expected_file": "03_llm_evaluation_and_observability.pdf", "expected_page": 4, "expected_tool": "search_notes"}
+{"id": "a22", "question": "Why should structured model output be validated even if it parses as valid JSON?", "type": "answerable", "expected_file": "04_prompt_engineering_and_llm_serving.pdf", "expected_page": 2, "expected_tool": "search_notes"}
+{"id": "a29", "question": "What is the difference between an SLI and an SLO?", "type": "answerable", "expected_file": "05_ai_application_production_and_safety.pdf", "expected_page": 3, "expected_tool": "search_notes"}
+{"id": "n03", "question": "What is React Native and why is it used?", "type": "not_in_notes", "expected_file": null, "expected_page": null, "expected_tool": "web_search"}
+{"id": "n07", "question": "How does GST work in India?", "type": "not_in_notes", "expected_file": null, "expected_page": null, "expected_tool": "web_search"}
+{"id": "t03", "question": "What are my weak topics?", "type": "tool", "expected_file": null, "expected_page": null, "expected_tool": "weak_topics"}
+{"id": "f03", "question": "What does the jitter part add?", "type": "follow_up", "previous_question": "Why should retries use exponential backoff with jitter?", "expected_file": "05_ai_application_production_and_safety.pdf", "expected_page": 1, "expected_tool": "search_notes"}

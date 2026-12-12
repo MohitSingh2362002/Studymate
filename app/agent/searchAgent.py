@@ -1,3 +1,4 @@
+import time
 from app.ingest.pdf import cur, con
 from chat import CLIENT
 from app.agent.models import Quiz, QuizQuestion
@@ -306,6 +307,16 @@ def run_agent(query:str):
         )
     ]
 
+    start_time = time.perf_counter()
+    tools_called = []
+    sources = []
+    tokens = {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "thinking_tokens": 0,
+        "total_tokens": 0,
+    }
+
     # 2. Send conversation to Gemini
     for step in range(8):
         print(f"\n========== STEP {step} ==========")
@@ -324,12 +335,29 @@ def run_agent(query:str):
                 ),
             ),
         )
+        if response.usage_metadata:
+            in_tok = response.usage_metadata.prompt_token_count or 0
+            out_tok = response.usage_metadata.candidates_token_count or 0
+            think_tok = response.usage_metadata.thoughts_token_count or 0
+            tokens["input_tokens"] += in_tok
+            tokens["output_tokens"] += out_tok
+            tokens["thinking_tokens"] += think_tok
+            tokens["total_tokens"] += (
+                response.usage_metadata.total_token_count
+                or (in_tok + out_tok + think_tok)
+            )
+
         function_calls = response.function_calls
         if not function_calls:
-            print("Finished")
-            print("\nFinal Answer:")
             print(response.text)
-            return response.text
+            end_time = time.perf_counter()
+            return {
+                "answer": response.text,
+                "tools_called": tools_called,
+                "sources": sources,
+                "seconds": round(end_time - start_time, 4),
+                "tokens": tokens,
+            }
 
         conversation_history.append(response.candidates[0].content)
         tool_parts = []
@@ -337,6 +365,7 @@ def run_agent(query:str):
         for call in function_calls:
             tool_name = call.name
             args = dict(call.args)
+            tools_called.append({"name": tool_name, "arguments": args})
 
             print("Tool Name: ", tool_name)
             print("Arguments: ", args)
@@ -354,6 +383,7 @@ def run_agent(query:str):
                         result = TOOLS_MAP[tool_name](validate.query)
                     if isinstance(result, BaseModel):
                         result = result.model_dump()
+                        print("tool result :",result)
                     print("Tool Result Size: ", len(result) if result is not None else 0)
                 except Exception as e:
                     print("Tool Error:", e)
@@ -367,6 +397,19 @@ def run_agent(query:str):
                         )
                     )
             )
+            if tool_name == "search_notes" and isinstance(result, list):
+                for item in result:
+                    if isinstance(item, dict) and "file_name" in item:
+                        sources.append({
+                            "file_name": item["file_name"],
+                            "page": item.get("page"),
+                        })
+            elif tool_name == "web_search" and isinstance(result, str):
+                for line in result.splitlines():
+                    if '"url":' in line:
+                        url = line.split('"url":', 1)[1].strip().strip('", ')
+                        if url:
+                            sources.append({"url": url})
 
         conversation_history.append(
             types.Content(

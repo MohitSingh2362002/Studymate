@@ -103,7 +103,7 @@ def main():
     page INTEGER,
     content TEXT,
     embedding VECTOR(384));""")
-    pdf_files = sorted(Path("./DATA").glob("*.pdf"))
+    pdf_files = sorted(Path("./Test").glob("*.pdf"))
     for pdf_path in pdf_files:
         file_name = pdf_path.name
         with pymupdf.open(pdf_path) as doc:
